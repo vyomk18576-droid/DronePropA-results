@@ -38,7 +38,7 @@ To prevent temporal window leakage across train, validation, and test splits, al
 | **1D CNN (Single-Channel)** | Model 1 | 1 | 2,852 | 62.74 ± 5.46 | 65.51 ± 6.10 | 0.6642 | 0.6465 | 0.6513 |
 | **1D CNN (Single-Channel)** | Model 2 | 1 | 10,820 | 64.90 ± 5.84 | 67.85 ± 6.03 | 0.6867 | 0.6626 | 0.6690 |
 | **1D CNN (Single-Channel)** | Model 3 | 1 | 42,116 | 63.85 ± 5.31 | 66.89 ± 6.25 | 0.6790 | 0.6597 | 0.6648 |
-| **Dual-Branch TF-CNN** | Proposed | 13 | 77,700 | **80.49 ± 2.97** | **83.58 ± 3.17** | **0.8306** | **0.8315** | **0.8309** |
+| **Dual-Branch TF-CNN** | Proposed | 13 | 110,468 | **80.49 ± 2.97** | **83.58 ± 3.17** | **0.8306** | **0.8315** | **0.8309** |
 
 ## Generated Outputs & Plots
 
